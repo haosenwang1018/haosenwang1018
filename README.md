@@ -1,6 +1,6 @@
 Hi there, Sense here.
 
-work on [ble](https://benchmarks-last-exam.com/) with [james](https://x.com/JamesZhu1102)
+work on [ble](https://benchmarks-last-exam.com/)
 
 I believe in:
 
