@@ -1,8 +1,6 @@
 Hi there, Sense here.
 
-I have been learning LLMs and writing about efficient intelligence, with friends and with models. Been loving and learning model arch and infra, see [my writings](https://sensewang.com/writing/).
-
-I previously worked with [Roderick](https://www.kehandong.com/), one of the people I am most grateful to, on the founding team of [Starting Point One](https://startingpointone.com/). I researched and tinkered with robotics with [Mingwei](https://github.com/SC-Levi) at [BIGAI](https://eng.bigai.ai/).
+work on [ble](https://benchmarks-last-exam.com/) with [james](https://x.com/JamesZhu1102)
 
 I believe in:
 
@@ -23,8 +21,6 @@ I am passionate about:
 - Making predictions and judgments, then seeking correction. It is also how I learn.
 - Writing articles about my views.
 - Contributing pull requests to open source.
-- Moon and stars, hence the moon on [my homepage](https://sensewang.com) :)
-- Bach and Queen.
 - Working with people who dream that frontier intelligence belongs to everyone.
 
 If you work toward this too, write to me: [wanghaosen1018@gmail.com](mailto:wanghaosen1018@gmail.com)
